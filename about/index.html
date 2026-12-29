@@ -4,8 +4,9 @@ title: About
 ---
 
 <style>
-    .gtm { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: flex-start; }
+    .gtm { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: flex-start; margin-bottom: 2rem; }
     .gtm img { width: 120px; height: auto; }
+    .gtm img.photo { width: 100%; max-width: 320px; border-radius: 0.5rem; }
     .gtm div { flex: 1 1 18rem; }
     .gtm a { display: inline; }
     .gtm a::after { content: none; }
@@ -13,6 +14,14 @@ title: About
 </style>
 
 <h1 class="page-title">About</h1>
+
+<div class="page-content gtm">
+    <img class="photo" src="/about/gtm-photo.jpg" width="768" height="1024"
+         alt="Photo taken in my Brooklyn apartment, April 2023: A Classical Introduction to Modern Number Theory in the foreground, me in the background">
+    <div>
+        <p>I took the quiz as a silly little test, but my result of <b><i>A Classical Introduction to Modern Number Theory</i></b> is actually one of the only two Springer GTM books I own! (The other is <b><i>Linear Representations of Finite Groups</i></b> by Serre).</p>
+    </div>
+</div>
 
 <div class="page-content gtm">
     <img src="https://math.jhu.edu/~savitt/GTM/irlrosen.jpg" width="120" height="191"
