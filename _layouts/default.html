@@ -378,6 +378,11 @@
                 <a href="/">Home</a>
                 {% endif %}
 
+                {% if page.url contains '/about' %}
+                <a href="/about/" class="active"
+                {% endif %}
+                >About</a>
+
                 {% if page.url contains '/philosophy' %}
                 <a href="/philosophy" class="active">Philosophy</a>
                 {% else %}
